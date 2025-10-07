@@ -1,2 +1,2 @@
-# dicee
+# dice-game
  
